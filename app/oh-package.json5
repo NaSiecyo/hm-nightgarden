@@ -1,0 +1,11 @@
+{
+  "modelVersion": "26.0.1",
+  "name": "yepu",
+  "version": "1.0.0",
+  "description": "《夜圃》HarmonyOS 6 智能手表 · 环形向心塔防 · ArkTS + ArkUI Canvas 原型",
+  "main": "",
+  "author": "yepu",
+  "license": "ISC",
+  "dependencies": {},
+  "devDependencies": {}
+}

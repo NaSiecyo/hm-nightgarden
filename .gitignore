@@ -1,0 +1,27 @@
+# HarmonyOS / DevEco build outputs
+app/.hvigor/
+app/.idea/
+app/oh_modules/
+app/build/
+app/entry/build/
+app/entry/.preview/
+app/.cxx/
+app/local.properties
+
+# test harness generated working copies
+tests/harness/work/
+tests/harness/.last-run.txt
+
+# Node
+node_modules/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.log
+
+# local upload scaffolding (never commit)
+.ghpush/
+
+# internal workspace memory (not for publication)
+.workbuddy/

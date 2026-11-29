@@ -1,0 +1,20 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "《夜圃》环形向心塔防 · 主模块"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "《夜圃》主入口"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "夜圃"
+    },
+    {
+      "name": "vibrate_reason",
+      "value": "用于部署、击退与芯焰告警的极简触觉反馈；关闭后不影响视觉反馈与完整游玩"
+    }
+  ]
+}

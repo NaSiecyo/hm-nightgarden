@@ -1,0 +1,2 @@
+# 《夜圃》MVP 不启用混淆（build-profile.json5: arkOptions.obfuscation.ruleOptions.enable=false）。
+# 本文件仅用于消除 ruleOptions.files 的悬空引用；若日后启用混淆，在此追加合法规则。

@@ -1,0 +1,10 @@
+{
+  "name": "entry",
+  "version": "1.0.0",
+  "description": "《夜圃》entry 模块 · 零第三方依赖",
+  "main": "",
+  "author": "yepu",
+  "license": "ISC",
+  "dependencies": {},
+  "devDependencies": {}
+}
